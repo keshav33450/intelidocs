@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+firebase-admin
+sentence-transformers
+faiss-cpu
+rank-bm25
+groq
+transformers
+torch
+yake
+PyMuPDF
+python-docx
+python-pptx
+python-dotenv
+httpx
+pydantic
